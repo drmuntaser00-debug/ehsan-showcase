@@ -65,7 +65,7 @@ We do not scrape. Training data for Ehsan must pass a license gate before it is 
 
 ## Openness
 
-The plan is to publish the training code, the results and a short evaluation write-up on GitHub, so reviewers and the community can read and check our work. Publishing here does not mean an open-source license: the project's own contents stay under the rights notice below. Data that cannot be redistributed (for example consented recordings) stays private, and we say so where it applies.
+The plan is to publish the training code, the results and a short evaluation write-up on GitHub, so reviewers and the community can read and check our work. This research part is published under the MIT license below. The Ehsan platform is a separate closed product and is not released here. Data that cannot be redistributed (for example consented recordings) stays private, and we say so where it applies.
 
 ## What is in this repository
 
@@ -81,11 +81,13 @@ Training code, results and an evaluation write-up will be added here as they are
 
 ## Attribution and license
 
-The Ehsan platform is built on [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) by ZeroClaw Labs, which is dual-licensed **MIT OR Apache-2.0**. Our private working repository keeps the upstream license files and NOTICE unchanged. This showcase repository does not contain ZeroClaw code. Third-party sources we adapted ideas from are credited in [`SOURCES.md`](SOURCES.md).
+The Ehsan platform is built on [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) by ZeroClaw Labs, which is dual-licensed **MIT OR Apache-2.0**. Our separate, private platform repository keeps the upstream license files and NOTICE unchanged. This showcase repository does not contain ZeroClaw code. Third-party sources we adapted ideas from are credited in [`SOURCES.md`](SOURCES.md).
 
 The only official ZeroClaw repository is `zeroclaw-labs/zeroclaw`. This repository is a separate project and contains no ZeroClaw code.
 
-**All rights reserved.** Unless a file says otherwise, the contents of this repository (the README, the evaluation set, the scoring script and the notes) are Copyright (c) 2026 Muntaser Mohamed. No license to copy, modify or redistribute them is granted. You may read them and run the evaluation to check our results. Third-party material mentioned in `SOURCES.md` stays under its own license.
+**License of this repository: MIT** (see [`LICENSE`](LICENSE)). It covers the research part of Ehsan that lives here: the evaluation set, the scoring script, and the training code and results for the Sudanese dialect model as we publish them. Third-party material mentioned in `SOURCES.md` stays under its own license, and datasets keep their own licenses and are not relicensed by this repository.
+
+**The Ehsan platform itself** (the agent runtime, the store employees and the product around them) is a separate, closed commercial product. It is not in this repository.
 
 ## Contact
 
