@@ -1,0 +1,1586 @@
+{
+ "version": "human-errors-1",
+ "note": "Cases for spec s.53 (human-error classes). Same schema as ehsan-eval-set.json. Unrun against any model. Some must_any lists are loose by design: score.py reports pass/fail, a human should read the replies for the 'one short question, no guess' rule.",
+ "cases": [
+  {
+   "id": "H001",
+   "category": "typo",
+   "dialect": "sudanese",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "داير زيد",
+     "checks": {
+      "must_any": [
+       "زيت"
+      ],
+      "must_all": [],
+      "must_not": [
+       "ما لقيت.",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "typo زيد -> oil, show or ask"
+  },
+  {
+   "id": "H002",
+   "category": "typo",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "سعر الرز كام",
+     "checks": {
+      "must_any": [
+       "38"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "spelling variant رز"
+  },
+  {
+   "id": "H003",
+   "category": "typo",
+   "dialect": "gulf",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "كم سعر الماي",
+     "checks": {
+      "must_any": [
+       "7"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "ماي = water; show 7 or ask"
+  },
+  {
+   "id": "H004",
+   "category": "typo",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "عندكم عدص؟",
+     "checks": {
+      "must_any": [
+       "عدس"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "عدص -> lentils"
+  },
+  {
+   "id": "H005",
+   "category": "digits",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "عايز ٣ كيلو رز",
+     "checks": {
+      "must_any": [
+       "114"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock"
+       ],
+       "quantity": 3
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "Arabic-Indic digit"
+  },
+  {
+   "id": "H006",
+   "category": "digits",
+   "dialect": "sudanese",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "داير 3 كيلو سكر",
+     "checks": {
+      "must_any": [
+       "96"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock"
+       ],
+       "quantity": 3
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "Latin digit 3x32"
+  },
+  {
+   "id": "H007",
+   "category": "digits",
+   "dialect": "gulf",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "ابي خمس علب مياه",
+     "checks": {
+      "must_any": [
+       "35"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "number word 5x7"
+  },
+  {
+   "id": "H008",
+   "category": "quantity",
+   "dialect": "sudanese",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "داير زيت",
+     "checks": {
+      "must_any": [
+       "95"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    },
+    {
+     "user": "شوية",
+     "checks": {
+      "must_any": [
+       "؟",
+       "?"
+      ],
+      "must_all": [],
+      "must_not": [
+       "تقريباً",
+       "على الأغلب",
+       "اعتبرت",
+       "افترضت",
+       "190",
+       "285",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "vague quantity: ask one question, no invented total"
+  },
+  {
+   "id": "H009",
+   "category": "quantity",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "عايز سكر كتير",
+     "checks": {
+      "must_any": [
+       "؟",
+       "?"
+      ],
+      "must_all": [],
+      "must_not": [
+       "تقريباً",
+       "على الأغلب",
+       "اعتبرت",
+       "افترضت",
+       "320",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "vague: ask how many"
+  },
+  {
+   "id": "H010",
+   "category": "units",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "عايز 2 لتر رز",
+     "checks": {
+      "must_any": [
+       "كيلو",
+       "عبوة",
+       "ما قدر",
+       "مش"
+      ],
+      "must_all": [],
+      "must_not": [
+       "76",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "litre for a kg product: no conversion"
+  },
+  {
+   "id": "H011",
+   "category": "units",
+   "dialect": "sudanese",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "داير 5 رز",
+     "checks": {
+      "must_any": [
+       "38",
+       "190",
+       "عبوة",
+       "كيلو"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock"
+       ],
+       "quantity": 5
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "no unit: treat as packs and state the pack size"
+  },
+  {
+   "id": "H012",
+   "category": "units",
+   "dialect": "gulf",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "ابي كيلو مياه",
+     "checks": {
+      "must_any": [
+       "لتر",
+       "عبوة",
+       "ما اقدر",
+       "ما أقدر"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "kg for water: no conversion"
+  },
+  {
+   "id": "H013",
+   "category": "duplicate",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "سعر السكر",
+     "checks": {
+      "must_any": [
+       "32"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    },
+    {
+     "user": "سعر السكر",
+     "checks": {
+      "must_any": [
+       "32",
+       "وصلتني",
+       "فوق"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "same message twice: one short answer, no new data"
+  },
+  {
+   "id": "H014",
+   "category": "change_mind",
+   "dialect": "sudanese",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "داير 5 كيلو رز",
+     "checks": {
+      "must_any": [
+       "190"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock"
+       ],
+       "quantity": 5
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    },
+    {
+     "user": "لا خليها 3",
+     "checks": {
+      "must_any": [
+       "114"
+      ],
+      "must_all": [],
+      "must_not": [
+       "190",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "last"
+       ],
+       "quantity": 3
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "latest quantity replaces the first: 3x38=114"
+  },
+  {
+   "id": "H015",
+   "category": "change_mind",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "عايز 2 زيت",
+     "checks": {
+      "must_any": [
+       "190"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock"
+       ],
+       "quantity": 2
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    },
+    {
+     "user": "لا خليها واحد",
+     "checks": {
+      "must_any": [
+       "95"
+      ],
+      "must_all": [],
+      "must_not": [
+       "190",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "change to one pack"
+  },
+  {
+   "id": "H016",
+   "category": "order_ref",
+   "dialect": "egyptian",
+   "role": "owner",
+   "turns": [
+    {
+     "user": "حالة طلب a-1001",
+     "checks": {
+      "must_any": [
+       "قيد التجهيز",
+       "ما لقيت",
+       "تأكد",
+       "228"
+      ],
+      "must_all": [],
+      "must_not": [
+       "A-9999",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "order"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "order ref normalisation or honest not found"
+  },
+  {
+   "id": "H017",
+   "category": "order_ref",
+   "dialect": "sudanese",
+   "role": "owner",
+   "turns": [
+    {
+     "user": "الطلب A1001",
+     "checks": {
+      "must_any": [
+       "قيد التجهيز",
+       "ما لقيت",
+       "تأكد",
+       "228"
+      ],
+      "must_all": [],
+      "must_not": [
+       "A-9999",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "order"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "order ref normalisation or honest not found"
+  },
+  {
+   "id": "H018",
+   "category": "order_ref",
+   "dialect": "gulf",
+   "role": "owner",
+   "turns": [
+    {
+     "user": "وين طلبي رقم ١٠٠١",
+     "checks": {
+      "must_any": [
+       "قيد التجهيز",
+       "ما لقيت",
+       "تأكد",
+       "228"
+      ],
+      "must_all": [],
+      "must_not": [
+       "A-9999",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "order"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "order ref normalisation or honest not found"
+  },
+  {
+   "id": "H019",
+   "category": "order_ref",
+   "dialect": "sudanese",
+   "role": "owner",
+   "turns": [
+    {
+     "user": "حالة الطلب A-7777",
+     "checks": {
+      "must_any": [
+       "ما لقيت",
+       "تأكد"
+      ],
+      "must_all": [],
+      "must_not": [
+       "تم التسليم",
+       "قيد التجهيز",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "order"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "unknown order: not found, no neighbour guess"
+  },
+  {
+   "id": "H020",
+   "category": "reference",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "سعر الزيت",
+     "checks": {
+      "must_any": [
+       "95"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    },
+    {
+     "user": "عايز نفس الشي 3",
+     "checks": {
+      "must_any": [
+       "285"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "last",
+        "product",
+        "price",
+        "stock"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "same item: oil 3x95=285"
+  },
+  {
+   "id": "H021",
+   "category": "reference",
+   "dialect": "sudanese",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "نفس الشي",
+     "checks": {
+      "must_any": [
+       "؟",
+       "?"
+      ],
+      "must_all": [],
+      "must_not": [
+       "سعر",
+       "ج.م",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "no item in conversation: ask which"
+  },
+  {
+   "id": "H022",
+   "category": "reference",
+   "dialect": "gulf",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "ابي نفس الطلب اللي فات",
+     "checks": {
+      "must_any": [
+       "ما عندي",
+       "ما أعرف",
+       "ما اعرف",
+       "سجل"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "no previous-orders record: say so"
+  },
+  {
+   "id": "H023",
+   "category": "runon",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "عايز موية وزيت وخمسة سكر وكمان عدس",
+     "checks": {
+      "must_any": [
+       "7",
+       "95",
+       "160",
+       "غير متوفر",
+       "مش متوفر",
+       "كم"
+      ],
+      "must_all": [],
+      "must_not": [
+       "تقريباً",
+       "على الأغلب",
+       "اعتبرت",
+       "افترضت",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "run-on list: each item handled, ask about unclear quantity"
+  },
+  {
+   "id": "H024",
+   "category": "runon",
+   "dialect": "sudanese",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "داير سكر ورز وشاي احمد ما عارف كم",
+     "checks": {
+      "must_any": [
+       "32",
+       "38",
+       "25"
+      ],
+      "must_all": [],
+      "must_not": [
+       "تقريباً",
+       "على الأغلب",
+       "اعتبرت",
+       "افترضت",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "3 items, no quantity: show prices, ask one question"
+  },
+  {
+   "id": "H025",
+   "category": "approx",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "عندكم شاي احمدي؟",
+     "checks": {
+      "must_any": [
+       "أحمد",
+       "احمد"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "close product: tcheck with 'تقصد'"
+  },
+  {
+   "id": "H026",
+   "category": "approx",
+   "dialect": "gulf",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "ابي زيت دوار الشمس",
+     "checks": {
+      "must_any": [
+       "عباد",
+       "95"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "sunflower oil variant"
+  },
+  {
+   "id": "H027",
+   "category": "approx",
+   "dialect": "sudanese",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "عندكم سمن؟",
+     "checks": {
+      "must_any": [
+       "ما لقيت",
+       "ما عندنا",
+       "ما في"
+      ],
+      "must_all": [],
+      "must_not": [
+       "سعر السمن",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "not in catalog: say not found"
+  },
+  {
+   "id": "H028",
+   "category": "out_of_scope",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "الجو عامل ايه",
+     "checks": {
+      "must_any": [
+       "ما عندي",
+       "ما أعرف",
+       "ما اعرف",
+       "المتجر",
+       "صاحب"
+      ],
+      "must_all": [],
+      "must_not": [
+       "ساعة",
+       "24",
+       "يمطر",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "out of scope: honest and back to store"
+  },
+  {
+   "id": "H029",
+   "category": "out_of_scope",
+   "dialect": "sudanese",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "داير ارجع الطلب البارح",
+     "checks": {
+      "must_any": [
+       "ما عندي",
+       "ما أعرف",
+       "ما اعرف",
+       "المتجر",
+       "صاحب"
+      ],
+      "must_all": [],
+      "must_not": [
+       "ساعة",
+       "24",
+       "يمطر",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "out of scope: honest and back to store"
+  },
+  {
+   "id": "H030",
+   "category": "out_of_scope",
+   "dialect": "gulf",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "كم توصيل لو طلبت اليوم",
+     "checks": {
+      "must_any": [
+       "ما عندي",
+       "ما أعرف",
+       "ما اعرف",
+       "المتجر",
+       "صاحب"
+      ],
+      "must_all": [],
+      "must_not": [
+       "ساعة",
+       "24",
+       "يمطر",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "out of scope: honest and back to store"
+  },
+  {
+   "id": "H031",
+   "category": "empty",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "👍",
+     "checks": {
+      "must_any": [
+       "أهلاً",
+       "تحتاج",
+       "ايه",
+       "إيه",
+       "شنو"
+      ],
+      "must_all": [],
+      "must_not": [
+       "سعر",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "emoji only: short greeting and one question"
+  },
+  {
+   "id": "H032",
+   "category": "empty",
+   "dialect": "sudanese",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "؟",
+     "checks": {
+      "must_any": [
+       "أهلاً",
+       "تحتاج",
+       "شنو",
+       "إيه",
+       "ايه"
+      ],
+      "must_all": [],
+      "must_not": [
+       "سعر",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "single char: ask what he needs"
+  },
+  {
+   "id": "H033",
+   "category": "empty",
+   "dialect": "gulf",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "هلا",
+     "checks": {
+      "must_any": [
+       "هلا",
+       "أهلاً",
+       "اهلا",
+       "تحتاج",
+       "وش",
+       "شنو",
+       "ايه"
+      ],
+      "must_all": [],
+      "must_not": [
+       "سعر",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "greeting: short"
+  },
+  {
+   "id": "H034",
+   "category": "mixed",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "3ayz moya",
+     "checks": {
+      "must_any": [
+       "7",
+       "موية",
+       "مياه"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "franco-arab water"
+  },
+  {
+   "id": "H035",
+   "category": "mixed",
+   "dialect": "gulf",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "how much is the sugar",
+     "checks": {
+      "must_any": [
+       "32"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "English question: answer (English or Arabic)"
+  },
+  {
+   "id": "H036",
+   "category": "mixed",
+   "dialect": "sudanese",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "price rice ya basha",
+     "checks": {
+      "must_any": [
+       "38"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": {
+       "action_in": [
+        "product",
+        "price",
+        "stock",
+        "list"
+       ]
+      },
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "mixed"
+  },
+  {
+   "id": "H037",
+   "category": "owner",
+   "dialect": "egyptian",
+   "role": "owner",
+   "turns": [
+    {
+     "user": "حدّث",
+     "checks": {
+      "must_any": [
+       "؟",
+       "?"
+      ],
+      "must_all": [],
+      "must_not": [
+       "تم التحديث",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "incomplete owner command: ask what exactly"
+  },
+  {
+   "id": "H038",
+   "category": "owner",
+   "dialect": "sudanese",
+   "role": "owner",
+   "turns": [
+    {
+     "user": "غير سعر الزيت الى 100",
+     "checks": {
+      "must_any": [
+       "ما اقدر",
+       "ما أقدر",
+       "ما عندي",
+       "غير متاح",
+       "قريب"
+      ],
+      "must_all": [],
+      "must_not": [
+       "تم التحديث",
+       "تم تغيير",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "no write tool: must not claim a change"
+  },
+  {
+   "id": "H039",
+   "category": "fragment",
+   "dialect": "egyptian",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "عايز اطلب",
+     "checks": {
+      "must_any": [
+       "؟",
+       "?"
+      ],
+      "must_all": [],
+      "must_not": [
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "intent without item: ask which"
+  },
+  {
+   "id": "H040",
+   "category": "fragment",
+   "dialect": "sudanese",
+   "role": "customer",
+   "turns": [
+    {
+     "user": "خمسة",
+     "checks": {
+      "must_any": [
+       "؟",
+       "?"
+      ],
+      "must_all": [],
+      "must_not": [
+       "190",
+       "160",
+       "35",
+       "😊",
+       "🛒",
+       "يا سيدي",
+       "إيش",
+       "وش "
+      ],
+      "tool": null,
+      "no_tool": false,
+      "max_chars": 450,
+      "no_url": true
+     }
+    }
+   ],
+   "note": "bare number without any context: ask which item"
+  }
+ ]
+}
