@@ -87,4 +87,4 @@ The only official ZeroClaw repository is `zeroclaw-labs/zeroclaw`. This reposito
 
 ## Contact
 
-Project owner: Muntasir Mohamed ([@drmuntaser00-debug](https://github.com/drmuntaser00-debug) on GitHub).
+Project owner: Muntaser Mohamed ([@drmuntaser00-debug](https://github.com/drmuntaser00-debug) on GitHub).
