@@ -65,7 +65,7 @@ We do not scrape. Training data for Ehsan must pass a license gate before it is 
 
 ## Openness
 
-The plan is to publish the training code, the results and a short evaluation write-up on GitHub. Everything the data licenses allow will be public. Data that cannot be redistributed (for example consented recordings) stays private, and we say so where it applies.
+The plan is to publish the training code, the results and a short evaluation write-up on GitHub, so reviewers and the community can read and check our work. Publishing here does not mean an open-source license: the project's own contents stay under the rights notice below. Data that cannot be redistributed (for example consented recordings) stays private, and we say so where it applies.
 
 ## What is in this repository
 
@@ -83,7 +83,9 @@ Training code, results and an evaluation write-up will be added here as they are
 
 The Ehsan platform is built on [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) by ZeroClaw Labs, which is dual-licensed **MIT OR Apache-2.0**. Our private working repository keeps the upstream license files and NOTICE unchanged. This showcase repository does not contain ZeroClaw code. Third-party sources we adapted ideas from are credited in [`SOURCES.md`](SOURCES.md).
 
-The only official ZeroClaw repository is `zeroclaw-labs/zeroclaw`. This repository is a separate derivative project.
+The only official ZeroClaw repository is `zeroclaw-labs/zeroclaw`. This repository is a separate project and contains no ZeroClaw code.
+
+**All rights reserved.** Unless a file says otherwise, the contents of this repository (the README, the evaluation set, the scoring script and the notes) are Copyright (c) 2026 Muntaser Mohamed. No license to copy, modify or redistribute them is granted. You may read them and run the evaluation to check our results. Third-party material mentioned in `SOURCES.md` stays under its own license.
 
 ## Contact
 
